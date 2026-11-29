@@ -17,3 +17,4 @@
 - 2026-11-25 · bump deps
 - 2026-11-26 · api returned 429, added backoff
 - 2026-11-27 · clean logs
+- 2026-11-28 · reviewed the create flow
