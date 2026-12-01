@@ -20,3 +20,4 @@
 - 2026-11-28 · reviewed the create flow
 - 2026-11-29 · read the pump.fun docs
 - 2026-11-30 · api returned 429, added backoff
+- 2026-12-01 · sketch the next tool
