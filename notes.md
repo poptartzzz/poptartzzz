@@ -22,3 +22,4 @@
 - 2026-11-30 · api returned 429, added backoff
 - 2026-12-01 · sketch the next tool
 - 2026-12-02 · bump deps
+- 2026-12-03 · scratch note
