@@ -23,3 +23,4 @@
 - 2026-12-01 · sketch the next tool
 - 2026-12-02 · bump deps
 - 2026-12-03 · scratch note
+- 2026-12-04 · sketch the next tool
